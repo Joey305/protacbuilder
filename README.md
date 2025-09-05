@@ -166,7 +166,7 @@ Documentation in this repository is released under the **MIT License**.
 Application source code and proprietary datasets are private.
 
 ## Contact
-Access requests or collaborations: **hello@mindfuldiabetes.org**
+Access requests or collaborations: **jmschulz@med.miami.edu**
 
 ---
 
